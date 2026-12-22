@@ -10,6 +10,7 @@ html {
 body {
     font-family:Arial, Helvetica, sans-serif;
     background-color: #ffffff;
+    
 }
 :root {
     --color1: #ffffff;
@@ -19,6 +20,7 @@ body {
     --color5: #e0e1dd;
     --color6: #ffe5ae;
     --color7: #ffd700;
+    --color8: #0cc084;
 }
 header {
     padding-bottom: 75px;
@@ -72,7 +74,7 @@ color: var(--color7);
     background: var(--color2);
     border-radius: 24px;
     margin: 16px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.23);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
 }
  
 h1 {
@@ -100,6 +102,65 @@ section {
     padding: 6px;
     margin: 6px;
     line-height: 1.15;
+}
+#about {
+    text-align: center;
+background-color: var(--color8);
+margin: 16px;
+border-radius: 18px;
+padding-bottom: 15px;
+}
+#about h2 {
+    padding: 15px;
+    margin: 8px;
+    font-size: 1.8rem;
+    color: var(--color3);
+}
+.about-me {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    background: var(--color1);
+    text-align: center;
+    margin: 16px;
+    border-radius: 24px;
+   
+}
+.image {
+    padding: 4px;
+width: 100%;
+display: block;
+    border-radius: 50%;
+    transition: transform 0.25s ease, filter 0.25s ease, box-shadow 0.25s ease;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+.image:hover {
+    transform: scale(1.05);
+    filter: saturate(1.4) brightness(1.05) hue-rotate(-8deg);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+   background: linear-gradient(to right, red, yellow, green, cyan, blue, gold, black, orange, magenta);
+    background-size: 200% 200%;
+    animation: flow 5s linear infinite;
+    
+}
+img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%;
+  
+}
+.text {
+width: 75%;
+    padding: 24px;
+    margin: 12px;
+    
+    font-size: 1.4rem;
+    line-height: 1.6;
+  
 }
 #projects {
     
@@ -156,7 +217,7 @@ padding: 20px;
 margin: 16px;
 border-radius: 22px;
 background: var(--color2);
-box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.23);
+box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
 }
 #contact h2 {
     padding: 18px;
@@ -183,7 +244,7 @@ box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.23);
 }
 
 .social-contacts a:hover {
-    transform: translateY(-8px);
+    transform: translateY(-6px);
     transition: 0.2s ease;
 }
 
@@ -218,24 +279,30 @@ svg {
 }
 
 @media (max-width: 768px) {
+    
     main {
         padding-top: 75px;
     }
-    
     #navbar {
         display: flex;
-        flex-direction: column;
-        justify-content: space-evenly;
+        flex-direction: row;
+        justify-content: space-between;
     }
     #navbar li {
        
-        margin: 8px 0;
+        margin: 4px 0;
     }
 h1 { 
     font-size: 2.1rem;
    }
-
-
+.about-me {
+    flex-direction: column;
+    
+}
+.text {
+    width: 100%;
+    line-height: 1.1;
+}
     .social-contacts {
         grid-template-columns: repeat(3, 1fr);
     }
