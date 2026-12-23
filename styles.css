@@ -159,8 +159,12 @@ width: 75%;
     margin: 12px;
     
     font-size: 1.4rem;
-    line-height: 1.6;
+   
   
+}
+
+.text p {
+    line-height: 1.2;
 }
 #projects {
     
@@ -285,12 +289,14 @@ svg {
     }
     #navbar {
         display: flex;
-        flex-direction: row;
+        flex-direction: column;
         justify-content: space-between;
+        padding: 8px;
     }
     #navbar li {
        
-        margin: 4px 0;
+       
+        margin: 8px;
     }
 h1 { 
     font-size: 2.1rem;
@@ -306,6 +312,21 @@ h1 {
     .social-contacts {
         grid-template-columns: repeat(3, 1fr);
     }
+}
+
+@media (max-width: 480px) {
+
+    #navbar {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 8px;
+    }
+    #navbar li {
+        display: block;
+        font-size: 1.3rem;
+    }
+    
 }
 
 @keyframes flow {
